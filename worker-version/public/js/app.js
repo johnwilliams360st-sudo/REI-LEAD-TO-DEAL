@@ -296,7 +296,7 @@ document.addEventListener('DOMContentLoaded', () => {
           throw new Error(result.message || 'Submission could not be completed.');
         }
         feedback.className = 'form-feedback success';
-        feedback.textContent = `${result.message} (Ref: ${result.leadId})`;
+        feedback.textContent = result.message;
         form.reset();
       } catch (err) {
         feedback.className = 'form-feedback error';
