@@ -1,0 +1,11 @@
+name = "rei-lead-to-deal"
+compatibility_date = "2026-12-14"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rei-lead-to-deal"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+# Add non-secret configuration here. Set GHL_WEBHOOK_URL as a secret if used.
