@@ -1,0 +1,18 @@
+rei-lead-to-deal/
+├── public/
+│   ├── index.html                  # Complete 9-page semantic HTML structure
+│   ├── css/
+│   │   └── styles.css              # Custom brand palette, layout, responsive & print styles
+│   ├── js/
+│   │   ├── data.js                 # All 15 services, tech stack, industries, portfolio & guides
+│   │   └── app.js                  # SPA router, filtering, modal, copy-to-clipboard & validation
+│   └── assets/
+│       ├── logo-mark.svg           # Brand geometric monogram & emblem
+│       ├── hero-architecture.svg   # Real estate lead-to-deal system illustration
+│       └── favicon.svg             # Browser tab icon
+├── data/
+│   └── .gitkeep                    # Folder where leads.json is stored
+├── server.js                       # Node.js + Express backend (SMTP + optional GHL webhook)
+├── package.json                    # Dependencies & npm scripts
+├── .env.example                    # Environment configuration template
+└── .gitignore                      # Git exclusion rules
