@@ -63,8 +63,8 @@ async function handleInquiry(request, env) {
 
   const errors = {};
   if (lead.name.length < 2) errors.name = "Client name is required.";
-  if (lead.phone.replace(/\\D/g, "").length < 7) errors.phone = "A valid phone number is required.";
-  if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(lead.email)) errors.email = "A valid email address is required.";
+  if (lead.phone.replace(/\D/g, "").length < 7) errors.phone = "A valid phone number is required.";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email)) errors.email = "A valid email address is required.";
   if (Object.keys(errors).length) {
     return json({
       success: false,
